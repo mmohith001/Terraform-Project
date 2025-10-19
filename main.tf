@@ -73,8 +73,8 @@ ingress {
 }
 
 resource "aws_instance" "server" {
-  ami                    = "ami-0261755bbcb8c4a84"
-  instance_type          = "t2.micro"
+  ami                    = "ami-12345"
+  instance_type          = "t2.nano"
   key_name      = aws_key_pair.terraform-kp.key_name
   vpc_security_group_ids = [aws_security_group.mysg.id]
   subnet_id              = aws_subnet.main.id
